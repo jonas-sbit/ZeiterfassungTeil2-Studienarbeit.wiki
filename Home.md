@@ -24,7 +24,7 @@ Wir haben uns für eine agile Form der Softwareentwicklung entschieden, arbeiten
 
 Hier wird sich in einem wöchentlichen Rhythmus besprochen, und das weitere Vorgehen definiert. Weitere On-Demand-Meetings ergeben sich aus den Besprechungen und Problemstellungen. 
 
-Alle Meetings werden in einer separaten [Wikiseite](https://github.com/jonas-sbit/ZeiterfassungTeil2-Studienarbeit/wiki/Meetings)dokumentiert. 
+Alle Meetings werden in einer separaten [Wikiseite](https://github.com/jonas-sbit/ZeiterfassungTeil2-Studienarbeit/wiki/Meetings) dokumentiert. 
 
 ## Kommunikationskanäle:
 * Discord
