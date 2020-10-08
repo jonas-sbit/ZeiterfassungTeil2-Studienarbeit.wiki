@@ -1,0 +1,1 @@
+In diesem Abschnitt wird die Erstellung des Frontends dokumentiert.
