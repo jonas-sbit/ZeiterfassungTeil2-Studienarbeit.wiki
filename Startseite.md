@@ -24,9 +24,13 @@ Wir haben uns für eine agile Form der Softwareentwicklung entschieden, arbeiten
 
 Hier wird sich in einem wöchentlichen Rhythmus besprochen, und das weitere Vorgehen definiert. Weitere On-Demand-Meetings ergeben sich aus den Besprechungen und Problemstellungen. 
 
+Alle Meetings werden in einer separaten Wikiseite dokumentiert. 
+
 ## Kommunikationskanäle:
 * Discord
 * GitHub
 * Mail
 * WhatsApp
 
+## Dokumentation
+Neben der Dokumentation im Quellcode wird mit jedem Beenden einer Aufgabe das GitHub Wiki aktualisiert. Je nach Absprache mit Herrn Lorke wird im Anschluss an das Projekt eine umfassende Abschlussdokumentation geschrieben.
