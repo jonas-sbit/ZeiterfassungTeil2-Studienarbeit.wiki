@@ -14,3 +14,16 @@ im Home-Office oder an anderen Orten als dem Unternehmessitz tätig sind.
 * Konzeptionierung einer Arbeitszeiterfassungssoftware
 * Entwicklung einer Arbeitszeiterfassungssoftware
 * Dokumentation der Vorgehensweise 
+
+# Projektstruktur
+
+# Meetingstruktur
+
+Hier wird sich in einem wöchentlichen Rhythmus besprochen, und das weitere Vorgehen definiert. Weitere On-Demand-Meetings ergeben sich aus den Besprechungen und Problemstellungen. 
+
+## Kommunikationskanäle:
+* Discord
+* GitHub
+* Mail
+* WhatsApp
+
