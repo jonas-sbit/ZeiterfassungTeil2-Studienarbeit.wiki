@@ -10,3 +10,5 @@ im Home-Office oder an anderen Orten als dem Unternehmessitz tätig sind.
 
 * Rechtliche Rahmenbedingungen zum Thema Arbeitszeiterfassung überprüfen und dokumentieren
 * Konzeptionierung einer Arbeitszeiterfassungssoftware
+* Entwicklung einer Arbeitszeiterfassungssoftware
+* Dokumentation der Vorgehensweise 
