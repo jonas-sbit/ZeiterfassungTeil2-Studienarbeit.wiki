@@ -1,0 +1,1 @@
+In diesem Abschnitt wird die Aufgabenverteilung der Projektmitglieder beschrieben.
