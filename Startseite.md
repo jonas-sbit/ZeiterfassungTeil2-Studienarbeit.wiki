@@ -8,6 +8,8 @@ im Home-Office oder an anderen Orten als dem Unternehmessitz tätig sind.
 
 # Aufgabenstellungen
 
+* Projektstruktur beschreiben
+* Meetingstruktur beschreiben
 * Rechtliche Rahmenbedingungen zum Thema Arbeitszeiterfassung überprüfen und dokumentieren
 * Konzeptionierung einer Arbeitszeiterfassungssoftware
 * Entwicklung einer Arbeitszeiterfassungssoftware
