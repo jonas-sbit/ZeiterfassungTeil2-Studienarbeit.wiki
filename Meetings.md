@@ -10,3 +10,4 @@ In diesem Abschnitt werden alle Meetings dokumentiert.
   * Planung der Meetingstruktur
   * Festlegung und Einrichtung der Kommunikationskanäle
   * Planung der Dokumentation
+
