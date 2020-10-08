@@ -17,7 +17,10 @@ im Home-Office oder an anderen Orten als dem Unternehmessitz tätig sind.
 
 # Projektstruktur
 
-# Meetingstruktur
+## Methodik
+Wir haben uns für eine agile Form der Softwareentwicklung entschieden, arbeiten nach Methodik der Story-Cards und der Issues. 
+
+## Meetingstruktur
 
 Hier wird sich in einem wöchentlichen Rhythmus besprochen, und das weitere Vorgehen definiert. Weitere On-Demand-Meetings ergeben sich aus den Besprechungen und Problemstellungen. 
 
