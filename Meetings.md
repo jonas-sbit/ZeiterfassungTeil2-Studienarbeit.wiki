@@ -5,4 +5,4 @@ In diesem Abschnitt werden alle Meetings dokumentiert.
 * Erarbeitung der Zielsetzungen
 * Festlegung der Aufgabenstellungen
 * Erstellung des Projektablaufplans
-  * Erstellung der Projektstruktur
+ * Erstellung der Projektstruktur
