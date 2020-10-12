@@ -18,6 +18,7 @@ Nach Recherche der technischen und rechtlichen Rahmenbedingungen haben wir uns f
 * Benutzerverwaltung
   * Zugriffsberechtigungen
 * Manipulationssicherheit
+* Mandatenfähigkeit
   
 ## Umfeld
 
