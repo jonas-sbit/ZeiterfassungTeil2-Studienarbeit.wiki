@@ -28,3 +28,8 @@ Nach Recherche der technischen und rechtlichen Rahmenbedingungen haben wir uns f
 * Zugang über Nutzername & Passwort
 * Datenbank: SQL-Express (bis 10 GB pro Datenbank umsonst)
 
+## Meilensteine 
+
+* Mock-UP für die Oberfläche (Canva)
+* Konzeptionierung der Web-API
+* Datenbank einrichten und Tabellenstruktur festlegen
