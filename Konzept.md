@@ -17,6 +17,7 @@ Nach Recherche der technischen und rechtlichen Rahmenbedingungen haben wir uns f
   * Tarifbestimmungen
 * Benutzerverwaltung
   * Zugriffsberechtigungen
+* Zeitverteilung auf Projekte & Anlegen von Projekten
 * Manipulationssicherheit
 * Mandatenfähigkeit
   
