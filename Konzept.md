@@ -19,3 +19,11 @@ Nach Recherche der technischen und rechtlichen Rahmenbedingungen haben wir uns f
   * Zugriffsberechtigungen
 * Manipulationssicherheit
   
+## Umfeld
+
+* Web-App mit Angular als Front-End
+* Web API mit C# als Back-End 
+* Deployed über die Cloud
+* Zugang über Nutzername & Passwort
+* Datenbank: SQL-Express (bis 10 GB pro Datenbank umsonst)
+
