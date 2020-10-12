@@ -6,10 +6,16 @@ Nach Recherche der technischen und rechtlichen Rahmenbedingungen haben wir uns f
 ## Funktionen
 * Stempeln (Kommen, Gehen) 
 * Pausenfunktionen
-* Anzeige von Arbeitszeiten für Berechtigte
+* Berichte / Statistiken
+  * Anzeige von Arbeitszeiten für Berechtigte
+  * Monats-, Jahres- Bericht
+  * Urlaubsplanung und Historie´
+  * Formen des Arbeitens
 * Konfigurationsmöglichkeiten für Variablen
   * Pausen
   * Arbeitszeiten (Kernarbeitszeiten)
   * Tarifbestimmungen
+* Benutzerverwaltung
   * Zugriffsberechtigungen
+* Manipulationssicherheit
   
